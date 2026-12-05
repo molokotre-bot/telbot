@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="1040" viewBox="0 0 440 1040" role="img" aria-labelledby="title desc">
+  <title id="title">Crypto Signals Telegram bot, mobile chat preview</title>
+  <desc id="desc">A Telegram mobile dark-theme mockup displaying a concise BTC and ETH analysis. All prices are fictional.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0.85" y2="1"><stop offset="0" stop-color="#101820"/><stop offset="1" stop-color="#162536"/></linearGradient>
+    <pattern id="texture" width="45" height="45" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#344554" opacity=".55"/><path d="M28 10l6 6-6 6-6-6z" fill="none" stroke="#344554" opacity=".35"/></pattern>
+    <style>.ui{font-family:Arial,Helvetica,sans-serif}.white{fill:#e6edf3}.muted{fill:#91a1b0}</style>
+  </defs>
+  <g class="ui">
+    <rect width="440" height="1040" rx="25" fill="#080c10"/>
+    <rect x="8" y="8" width="424" height="1024" rx="22" fill="#101820"/>
+    <text x="28" y="37" class="white" font-size="13" font-weight="700">12:45</text>
+    <text x="375" y="37" class="white" font-size="12">●●●  ▰</text>
+    <rect x="8" y="53" width="424" height="72" fill="#17212b"/>
+    <text x="26" y="94" fill="#64b5f6" font-size="17">‹</text>
+    <circle cx="72" cy="89" r="22" fill="#29a67e"/><text x="72" y="94" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">CS</text>
+    <text x="106" y="85" class="white" font-size="15" font-weight="700">Crypto Signals Demo</text>
+    <text x="106" y="104" class="muted" font-size="11">бот</text>
+    <circle cx="409" cy="84" r="2" fill="#9baab7"/><circle cx="409" cy="91" r="2" fill="#9baab7"/><circle cx="409" cy="98" r="2" fill="#9baab7"/>
+    <rect x="8" y="125" width="424" height="832" fill="url(#wall)"/><rect x="8" y="125" width="424" height="832" fill="url(#texture)" opacity=".6"/>
+    <rect x="159" y="137" width="122" height="22" rx="11" fill="#273847"/><text x="220" y="152" text-anchor="middle" fill="#c7d1db" font-size="10">5 ГРУДНЯ</text>
+
+    <rect x="19" y="171" width="402" height="764" rx="13" fill="#182533"/>
+    <text x="34" y="198" class="white" font-size="16" font-weight="700">📊 Огляд ринку · BTC / ETH</text>
+    <text x="34" y="218" class="muted" font-size="10.5">15m · 05.12.2026 12:45 UTC · публічні дані</text>
+    <rect x="34" y="229" width="372" height="25" rx="6" fill="#203647"/>
+    <text x="46" y="246" fill="#b8dcf4" font-size="10.5" font-weight="700">ДЕМО · прикладні ціни вигадані</text>
+
+    <text x="34" y="281" fill="#8dd2ff" font-size="13.5" font-weight="700">₿  BITCOIN · BTC</text>
+    <text x="34" y="301" class="white" font-size="11.5">🟢 Зростальний ухил: 3/5 бірж</text>
+    <text x="43" y="323" class="white" font-size="11.5">🟢 Binance · <tspan fill="#d8eaff" font-family="monospace">92,418.20 USDT</tspan> · RSI 58.2</text>
+    <text x="59" y="340" class="muted" font-size="10">EMA 9 вище EMA 21</text>
+    <text x="43" y="362" class="white" font-size="11.5">🟢 Bybit · <tspan fill="#d8eaff" font-family="monospace">92,401.70 USDT</tspan> · RSI 55.8</text>
+    <text x="59" y="379" class="muted" font-size="10">EMA 9 вище EMA 21</text>
+    <text x="43" y="401" class="white" font-size="11.5">🟢 OKX · <tspan fill="#d8eaff" font-family="monospace">92,396.40 USDT</tspan> · RSI 52.7</text>
+    <text x="59" y="418" class="muted" font-size="10">EMA 9 вище EMA 21</text>
+    <text x="43" y="440" class="white" font-size="11.5">🟡 Kraken · <tspan fill="#d8eaff" font-family="monospace">92,429.10 USDT</tspan> · RSI 49.9</text>
+    <text x="59" y="457" class="muted" font-size="10">EMA 9 нижче або дорівнює EMA 21</text>
+    <text x="43" y="479" class="white" font-size="11.5">🔴 Coinbase Exchange · <tspan fill="#d8eaff" font-family="monospace">92,412.80 USDT</tspan></text>
+    <text x="59" y="496" class="muted" font-size="10">RSI 47.3 · EMA 9 нижче або дорівнює EMA 21</text>
+
+    <path d="M34 510H406" stroke="#304151"/>
+    <text x="34" y="537" fill="#c2a8ff" font-size="13.5" font-weight="700">Ξ  ETHEREUM · ETH</text>
+    <text x="34" y="557" class="white" font-size="11">🟡 Змішані показники · 🟢 2 зростання ·</text>
+    <text x="51" y="574" class="white" font-size="11">🔴 1 спад · 🟡 2 нейтрально</text>
+    <text x="43" y="597" class="white" font-size="11.5">🟢 Binance · <tspan fill="#d8eaff" font-family="monospace">3,214.65 USDT</tspan> · RSI 56.1</text>
+    <text x="59" y="614" class="muted" font-size="10">EMA 9 вище EMA 21</text>
+    <text x="43" y="636" class="white" font-size="11.5">🟢 Bybit · <tspan fill="#d8eaff" font-family="monospace">3,213.90 USDT</tspan> · RSI 53.4</text>
+    <text x="59" y="653" class="muted" font-size="10">EMA 9 вище EMA 21</text>
+    <text x="43" y="675" class="white" font-size="11.5">🟡 OKX · <tspan fill="#d8eaff" font-family="monospace">3,212.88 USDT</tspan> · RSI 50.2</text>
+    <text x="59" y="692" class="muted" font-size="10">EMA 9 нижче або дорівнює EMA 21</text>
+    <text x="43" y="714" class="white" font-size="11.5">🔴 Kraken · <tspan fill="#d8eaff" font-family="monospace">3,215.05 USDT</tspan> · RSI 46.8</text>
+    <text x="59" y="731" class="muted" font-size="10">EMA 9 нижче або дорівнює EMA 21</text>
+    <text x="43" y="753" class="white" font-size="11.5">🟡 Coinbase Exchange · <tspan fill="#d8eaff" font-family="monospace">3,214.30 USDT</tspan></text>
+    <text x="59" y="770" class="muted" font-size="10">RSI 51.0 · EMA 9 нижче або дорівнює EMA 21</text>
+    <path d="M34 786H406" stroke="#304151"/>
+    <text x="34" y="809" class="muted" font-size="9.5">EMA 9/21 + RSI 14 · лише закриті свічки</text>
+    <text x="34" y="827" class="muted" font-size="9.5">⚠️ Не фінансова порада й не команда на торгівлю.</text>
+    <text x="388" y="916" text-anchor="end" class="muted" font-size="9">12:45</text>
+
+    <rect x="8" y="957" width="424" height="75" fill="#17212b"/>
+    <circle cx="37" cy="993" r="13" fill="none" stroke="#91a1b0" stroke-width="1.7"/><path d="M37 986v14M30 993h14" stroke="#91a1b0" stroke-width="1.7"/>
+    <rect x="61" y="974" width="332" height="38" rx="19" fill="#242f3a"/><text x="79" y="998" class="muted" font-size="12">Повідомлення</text>
+    <path d="M399 986l17 8-17 8 4-7z" fill="#59a9e3"/>
+    <rect x="170" y="1020" width="100" height="5" rx="2.5" fill="#e9edf0"/>
+  </g>
+</svg>
